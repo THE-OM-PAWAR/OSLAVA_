@@ -1,5 +1,13 @@
 node_modules
+
 colours.txt
+
 development box
-.env
+
 sitemap.xml
+
+config.bat
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
